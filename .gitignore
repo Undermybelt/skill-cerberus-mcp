@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.nyc_output
+.DS_Store
+.vscode/
+.idea/
+*.tgz
+cerberus-mcp.yaml

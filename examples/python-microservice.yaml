@@ -1,0 +1,27 @@
+# Python Microservice Example Configuration
+
+mcp:
+  server:
+    transport: stdio
+
+analysis:
+  languages:
+    - python
+  max_files: 1000
+
+reduction:
+  ast_compression: true
+  inline_small_functions: true
+  threshold_lines: 3
+
+output:
+  format: mcp
+  max_depth: 8
+
+# Example usage:
+#
+# cerberus-mcp start --repo /path/to/microservice --language python
+#
+# Then ask Claude:
+# "Show me call graph for the `handle_request` function"
+# "What are dependencies of the `models` module?"

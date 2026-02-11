@@ -1,0 +1,30 @@
+# React + TypeScript Example Configuration
+
+mcp:
+  server:
+    transport: stdio
+
+analysis:
+  languages:
+    - typescript
+    - typescriptreact
+  max_files: 5000
+
+reduction:
+  inline_small_functions: true
+  threshold_lines: 5
+
+output:
+  format: mcp
+  max_depth: 5
+
+# Claude Desktop Configuration (~/Library/Application Support/Claude/claude_desktop_config.json):
+#
+# {
+#   "mcpServers": {
+#     "cerberus": {
+#       "command": "cerberus-mcp",
+#       "args": ["start", "--repo", "/path/to/react-app", "--language", "typescript"]
+#     }
+#   }
+# }
